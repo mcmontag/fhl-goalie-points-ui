@@ -1,10 +1,10 @@
 {
  "meta": {
-  "lastRunUtc": "2026-12-03T06:22:09Z",
+  "lastRunUtc": "2026-12-04T06:44:54Z",
   "leagueName": "New League Who Dis",
   "season": "2026-2027",
   "auditIssuesUrl": "https://github.com/mcmontag/fhl-goalie-points-ui/issues",
-  "currentScoringPeriod": 66,
+  "currentScoringPeriod": 67,
   "currentWeek": 10,
   "totalWeeks": 25,
   "regularSeasonWeeks": 23,
@@ -253,6 +253,30 @@
    "timeInPeriod": "08:54",
    "highlightUrl": "https://nhl.com/video/wsh-bos-lindholm-scores-goal-against-charlie-lindgren-6408718505112",
    "auditIssue": 8
+  },
+  {
+   "id": "2026020459-359-8482661-goal",
+   "timestamp": "2026-12-04T03:00:00Z",
+   "gameDate": "2026-12-03",
+   "week": 10,
+   "scoringPeriod": 66,
+   "matchupId": 39,
+   "goalieName": "Jesper Wallstedt",
+   "goalieId": 8482661,
+   "nhlTeam": "MIN",
+   "headshotUrl": "https://assets.nhle.com/mugs/nhl/20262027/MIN/8482661.png",
+   "fantasyTeamId": 4,
+   "fantasyTeamName": "Knies Guys Finish 1st",
+   "eventType": "goal",
+   "strength": "ev",
+   "pointsAdded": 3.0,
+   "benched": false,
+   "gameId": 2026020459,
+   "eventId": 359,
+   "period": 3,
+   "timeInPeriod": "18:25",
+   "highlightUrl": "https://nhl.com/video/jesper-wallstedt-with-a-goal-vs-los-angeles-kings-6409253792112",
+   "auditIssue": null
   }
  ],
  "matchups": [
@@ -1164,16 +1188,16 @@
    "homeTeam": {
     "id": 7,
     "name": "Justin Danforth for Hart",
-    "rawScore": 64.6,
-    "adjustedScore": 64.6,
+    "rawScore": 73.75,
+    "adjustedScore": 73.75,
     "adjustment": 0.0,
     "goaliePoints": 0.0
    },
    "awayTeam": {
     "id": 5,
     "name": "Fresh Prince",
-    "rawScore": 23.75,
-    "adjustedScore": 23.75,
+    "rawScore": 25.85,
+    "adjustedScore": 25.85,
     "adjustment": 0.0,
     "goaliePoints": 0.0
    },
@@ -1189,16 +1213,16 @@
    "homeTeam": {
     "id": 3,
     "name": "Nicholas's Nifty Team",
-    "rawScore": 36.75,
-    "adjustedScore": 36.75,
+    "rawScore": 37.25,
+    "adjustedScore": 37.25,
     "adjustment": 0.0,
     "goaliePoints": 0.0
    },
    "awayTeam": {
     "id": 1,
     "name": "McDavid, et al. 2026",
-    "rawScore": 51.9,
-    "adjustedScore": 51.9,
+    "rawScore": 67.15,
+    "adjustedScore": 67.15,
     "adjustment": 0.0,
     "goaliePoints": 0.0
    },
@@ -1214,21 +1238,21 @@
    "homeTeam": {
     "id": 6,
     "name": "Let's do that hockey",
-    "rawScore": 50.7,
-    "adjustedScore": 50.7,
+    "rawScore": 53.2,
+    "adjustedScore": 53.2,
     "adjustment": 0.0,
     "goaliePoints": 0.0
    },
    "awayTeam": {
     "id": 4,
     "name": "Knies Guys Finish 1st",
-    "rawScore": 47.5,
-    "adjustedScore": 47.5,
-    "adjustment": 0.0,
-    "goaliePoints": 0.0
+    "rawScore": 57.5,
+    "adjustedScore": 60.5,
+    "adjustment": 3.0,
+    "goaliePoints": 3.0
    },
-   "rawLeader": "HOME",
-   "adjustedLeader": "HOME",
+   "rawLeader": "AWAY",
+   "adjustedLeader": "AWAY",
    "flipped": false
   },
   {
@@ -1239,16 +1263,16 @@
    "homeTeam": {
     "id": 2,
     "name": "it me",
-    "rawScore": 31.85,
-    "adjustedScore": 31.85,
+    "rawScore": 37.6,
+    "adjustedScore": 37.6,
     "adjustment": 0.0,
     "goaliePoints": 0.0
    },
    "awayTeam": {
     "id": 8,
     "name": "Columbus Landsharks",
-    "rawScore": 20.7,
-    "adjustedScore": 20.7,
+    "rawScore": 36.55,
+    "adjustedScore": 36.55,
     "adjustment": 0.0,
     "goaliePoints": 0.0
    },
