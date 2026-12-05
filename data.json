@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastRunUtc": "2026-12-05T06:16:27Z",
+  "lastRunUtc": "2026-12-05T16:07:37Z",
   "leagueName": "New League Who Dis",
   "season": "2026-2027",
   "auditIssuesUrl": "https://github.com/mcmontag/fhl-goalie-points-ui/issues",
@@ -1188,16 +1188,16 @@
    "homeTeam": {
     "id": 7,
     "name": "Justin Danforth for Hart",
-    "rawScore": 114.65,
-    "adjustedScore": 114.65,
+    "rawScore": 132.75,
+    "adjustedScore": 132.75,
     "adjustment": 0.0,
     "goaliePoints": 0.0
    },
    "awayTeam": {
     "id": 5,
     "name": "Fresh Prince",
-    "rawScore": 45.9,
-    "adjustedScore": 45.9,
+    "rawScore": 49.1,
+    "adjustedScore": 49.1,
     "adjustment": 0.0,
     "goaliePoints": 0.0
    },
@@ -1213,16 +1213,16 @@
    "homeTeam": {
     "id": 3,
     "name": "Nicholas's Nifty Team",
-    "rawScore": 86.2,
-    "adjustedScore": 86.2,
+    "rawScore": 109.65,
+    "adjustedScore": 109.65,
     "adjustment": 0.0,
     "goaliePoints": 0.0
    },
    "awayTeam": {
     "id": 1,
     "name": "McDavid, et al. 2026",
-    "rawScore": 113.6,
-    "adjustedScore": 113.6,
+    "rawScore": 126.65,
+    "adjustedScore": 126.65,
     "adjustment": 0.0,
     "goaliePoints": 0.0
    },
@@ -1238,16 +1238,16 @@
    "homeTeam": {
     "id": 6,
     "name": "Let's do that hockey",
-    "rawScore": 104.2,
-    "adjustedScore": 104.2,
+    "rawScore": 109.7,
+    "adjustedScore": 109.7,
     "adjustment": 0.0,
     "goaliePoints": 0.0
    },
    "awayTeam": {
     "id": 4,
     "name": "Knies Guys Finish 1st",
-    "rawScore": 86.45,
-    "adjustedScore": 89.45,
+    "rawScore": 90.1,
+    "adjustedScore": 93.1,
     "adjustment": 3.0,
     "goaliePoints": 3.0
    },
@@ -1263,16 +1263,16 @@
    "homeTeam": {
     "id": 2,
     "name": "it me",
-    "rawScore": 64.85,
-    "adjustedScore": 64.85,
+    "rawScore": 73.35,
+    "adjustedScore": 73.35,
     "adjustment": 0.0,
     "goaliePoints": 0.0
    },
    "awayTeam": {
     "id": 8,
     "name": "Columbus Landsharks",
-    "rawScore": 87.3,
-    "adjustedScore": 87.3,
+    "rawScore": 99.0,
+    "adjustedScore": 99.0,
     "adjustment": 0.0,
     "goaliePoints": 0.0
    },
