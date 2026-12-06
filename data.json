@@ -1,10 +1,10 @@
 {
  "meta": {
-  "lastRunUtc": "2026-12-06T03:44:08Z",
+  "lastRunUtc": "2026-12-06T12:55:30Z",
   "leagueName": "New League Who Dis",
   "season": "2026-2027",
   "auditIssuesUrl": "https://github.com/mcmontag/fhl-goalie-points-ui/issues",
-  "currentScoringPeriod": 68,
+  "currentScoringPeriod": 69,
   "currentWeek": 10,
   "totalWeeks": 25,
   "regularSeasonWeeks": 23,
@@ -300,7 +300,7 @@
    "period": 1,
    "timeInPeriod": "08:37",
    "highlightUrl": "https://nhl.com/video/tor-car-paul-scores-ppg-against-brandon-bussi-6409331571112",
-   "auditIssue": null
+   "auditIssue": 10
   }
  ],
  "matchups": [
@@ -1212,16 +1212,16 @@
    "homeTeam": {
     "id": 7,
     "name": "Justin Danforth for Hart",
-    "rawScore": 132.75,
-    "adjustedScore": 132.75,
+    "rawScore": 172.55,
+    "adjustedScore": 172.55,
     "adjustment": 0.0,
     "goaliePoints": 0.0
    },
    "awayTeam": {
     "id": 5,
     "name": "Fresh Prince",
-    "rawScore": 49.1,
-    "adjustedScore": 49.1,
+    "rawScore": 68.65,
+    "adjustedScore": 68.65,
     "adjustment": 0.0,
     "goaliePoints": 0.0
    },
@@ -1237,16 +1237,16 @@
    "homeTeam": {
     "id": 3,
     "name": "Nicholas's Nifty Team",
-    "rawScore": 109.65,
-    "adjustedScore": 109.65,
+    "rawScore": 128.7,
+    "adjustedScore": 128.7,
     "adjustment": 0.0,
     "goaliePoints": 0.0
    },
    "awayTeam": {
     "id": 1,
     "name": "McDavid, et al. 2026",
-    "rawScore": 126.65,
-    "adjustedScore": 126.65,
+    "rawScore": 158.45,
+    "adjustedScore": 158.45,
     "adjustment": 0.0,
     "goaliePoints": 0.0
    },
@@ -1262,16 +1262,16 @@
    "homeTeam": {
     "id": 6,
     "name": "Let's do that hockey",
-    "rawScore": 109.7,
-    "adjustedScore": 109.7,
+    "rawScore": 153.15,
+    "adjustedScore": 153.15,
     "adjustment": 0.0,
     "goaliePoints": 0.0
    },
    "awayTeam": {
     "id": 4,
     "name": "Knies Guys Finish 1st",
-    "rawScore": 90.1,
-    "adjustedScore": 93.1,
+    "rawScore": 143.65,
+    "adjustedScore": 146.65,
     "adjustment": 3.0,
     "goaliePoints": 3.0
    },
@@ -1287,16 +1287,16 @@
    "homeTeam": {
     "id": 2,
     "name": "it me",
-    "rawScore": 73.35,
-    "adjustedScore": 75.85,
+    "rawScore": 113.3,
+    "adjustedScore": 115.8,
     "adjustment": 2.5,
     "goaliePoints": 2.5
    },
    "awayTeam": {
     "id": 8,
     "name": "Columbus Landsharks",
-    "rawScore": 99.0,
-    "adjustedScore": 99.0,
+    "rawScore": 141.8,
+    "adjustedScore": 141.8,
     "adjustment": 0.0,
     "goaliePoints": 0.0
    },
