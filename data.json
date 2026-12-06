@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastRunUtc": "2026-12-05T16:07:37Z",
+  "lastRunUtc": "2026-12-06T03:44:08Z",
   "leagueName": "New League Who Dis",
   "season": "2026-2027",
   "auditIssuesUrl": "https://github.com/mcmontag/fhl-goalie-points-ui/issues",
@@ -277,6 +277,30 @@
    "timeInPeriod": "18:25",
    "highlightUrl": "https://nhl.com/video/jesper-wallstedt-with-a-goal-vs-los-angeles-kings-6409253792112",
    "auditIssue": 9
+  },
+  {
+   "id": "2026020471-163-8476932-assist",
+   "timestamp": "2026-12-06T00:00:00Z",
+   "gameDate": "2026-12-05",
+   "week": 10,
+   "scoringPeriod": 68,
+   "matchupId": 40,
+   "goalieName": "Anthony Stolarz",
+   "goalieId": 8476932,
+   "nhlTeam": "TOR",
+   "headshotUrl": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8476932.png",
+   "fantasyTeamId": 2,
+   "fantasyTeamName": "it me",
+   "eventType": "assist",
+   "strength": "pp",
+   "pointsAdded": 2.5,
+   "benched": false,
+   "gameId": 2026020471,
+   "eventId": 163,
+   "period": 1,
+   "timeInPeriod": "08:37",
+   "highlightUrl": "https://nhl.com/video/tor-car-paul-scores-ppg-against-brandon-bussi-6409331571112",
+   "auditIssue": null
   }
  ],
  "matchups": [
@@ -1264,9 +1288,9 @@
     "id": 2,
     "name": "it me",
     "rawScore": 73.35,
-    "adjustedScore": 73.35,
-    "adjustment": 0.0,
-    "goaliePoints": 0.0
+    "adjustedScore": 75.85,
+    "adjustment": 2.5,
+    "goaliePoints": 2.5
    },
    "awayTeam": {
     "id": 8,
