@@ -1,10 +1,10 @@
 {
  "meta": {
-  "lastRunUtc": "2026-12-09T04:33:38Z",
+  "lastRunUtc": "2026-12-09T18:42:14Z",
   "leagueName": "New League Who Dis",
   "season": "2026-2027",
   "auditIssuesUrl": "https://github.com/mcmontag/fhl-goalie-points-ui/issues",
-  "currentScoringPeriod": 71,
+  "currentScoringPeriod": 72,
   "currentWeek": 11,
   "totalWeeks": 25,
   "regularSeasonWeeks": 23,
@@ -354,7 +354,7 @@
    "period": 3,
    "timeInPeriod": "04:34",
    "highlightUrl": "https://nhl.com/video/nyr-car-svechnikov-scores-goal-against-dylan-garand-6409451720112",
-   "auditIssue": null
+   "auditIssue": 12
   }
  ],
  "matchups": [
@@ -1366,16 +1366,16 @@
    "homeTeam": {
     "id": 6,
     "name": "Let's do that hockey",
-    "rawScore": 8.4,
-    "adjustedScore": 8.4,
+    "rawScore": 29.2,
+    "adjustedScore": 29.2,
     "adjustment": 0.0,
     "goaliePoints": 0.0
    },
    "awayTeam": {
     "id": 7,
     "name": "Justin Danforth for Hart",
-    "rawScore": 39.2,
-    "adjustedScore": 41.2,
+    "rawScore": 76.7,
+    "adjustedScore": 78.7,
     "adjustment": 2.0,
     "goaliePoints": 2.0
    },
@@ -1391,21 +1391,21 @@
    "homeTeam": {
     "id": 2,
     "name": "it me",
-    "rawScore": 7.9,
-    "adjustedScore": 7.9,
+    "rawScore": 46.0,
+    "adjustedScore": 46.0,
     "adjustment": 0.0,
     "goaliePoints": 0.0
    },
    "awayTeam": {
     "id": 3,
     "name": "Nicholas's Nifty Team",
-    "rawScore": 11.85,
-    "adjustedScore": 11.85,
+    "rawScore": 41.4,
+    "adjustedScore": 41.4,
     "adjustment": 0.0,
     "goaliePoints": 0.0
    },
-   "rawLeader": "AWAY",
-   "adjustedLeader": "AWAY",
+   "rawLeader": "HOME",
+   "adjustedLeader": "HOME",
    "flipped": false
   },
   {
@@ -1416,21 +1416,21 @@
    "homeTeam": {
     "id": 8,
     "name": "Columbus Landsharks",
-    "rawScore": 12.75,
-    "adjustedScore": 12.75,
+    "rawScore": 42.9,
+    "adjustedScore": 42.9,
     "adjustment": 0.0,
     "goaliePoints": 0.0
    },
    "awayTeam": {
     "id": 1,
     "name": "McDavid, et al. 2026",
-    "rawScore": 7.0,
-    "adjustedScore": 7.0,
+    "rawScore": 51.65,
+    "adjustedScore": 51.65,
     "adjustment": 0.0,
     "goaliePoints": 0.0
    },
-   "rawLeader": "HOME",
-   "adjustedLeader": "HOME",
+   "rawLeader": "AWAY",
+   "adjustedLeader": "AWAY",
    "flipped": false
   },
   {
@@ -1441,21 +1441,21 @@
    "homeTeam": {
     "id": 4,
     "name": "Knies Guys Finish 1st",
-    "rawScore": 13.65,
-    "adjustedScore": 13.65,
+    "rawScore": 32.4,
+    "adjustedScore": 32.4,
     "adjustment": 0.0,
     "goaliePoints": 0.0
    },
    "awayTeam": {
     "id": 5,
     "name": "Fresh Prince",
-    "rawScore": 5.2,
-    "adjustedScore": 7.2,
+    "rawScore": 40.3,
+    "adjustedScore": 42.3,
     "adjustment": 2.0,
     "goaliePoints": 2.0
    },
-   "rawLeader": "HOME",
-   "adjustedLeader": "HOME",
+   "rawLeader": "AWAY",
+   "adjustedLeader": "AWAY",
    "flipped": false
   }
  ]
