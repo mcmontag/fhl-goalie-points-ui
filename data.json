@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastRunUtc": "2026-12-08T19:26:59Z",
+  "lastRunUtc": "2026-12-09T04:33:38Z",
   "leagueName": "New League Who Dis",
   "season": "2026-2027",
   "auditIssuesUrl": "https://github.com/mcmontag/fhl-goalie-points-ui/issues",
@@ -331,6 +331,30 @@
    "timeInPeriod": "12:59",
    "highlightUrl": "https://nhl.com/video/cbj-tbl-mikheyev-scores-goal-against-jet-greaves-6409407027112",
    "auditIssue": 11
+  },
+  {
+   "id": "2026020490-857-8481611-assist",
+   "timestamp": "2026-12-09T00:00:00Z",
+   "gameDate": "2026-12-08",
+   "week": 11,
+   "scoringPeriod": 71,
+   "matchupId": 44,
+   "goalieName": "Pyotr Kochetkov",
+   "goalieId": 8481611,
+   "nhlTeam": "CAR",
+   "headshotUrl": "https://assets.nhle.com/mugs/nhl/20262027/CAR/8481611.png",
+   "fantasyTeamId": 5,
+   "fantasyTeamName": "Fresh Prince",
+   "eventType": "assist",
+   "strength": "ev",
+   "pointsAdded": 2.0,
+   "benched": false,
+   "gameId": 2026020490,
+   "eventId": 857,
+   "period": 3,
+   "timeInPeriod": "04:34",
+   "highlightUrl": "https://nhl.com/video/nyr-car-svechnikov-scores-goal-against-dylan-garand-6409451720112",
+   "auditIssue": null
   }
  ],
  "matchups": [
@@ -1426,9 +1450,9 @@
     "id": 5,
     "name": "Fresh Prince",
     "rawScore": 5.2,
-    "adjustedScore": 5.2,
-    "adjustment": 0.0,
-    "goaliePoints": 0.0
+    "adjustedScore": 7.2,
+    "adjustment": 2.0,
+    "goaliePoints": 2.0
    },
    "rawLeader": "HOME",
    "adjustedLeader": "HOME",
