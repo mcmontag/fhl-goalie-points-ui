@@ -1,11 +1,11 @@
 {
  "meta": {
-  "lastRunUtc": "2026-12-13T22:39:02Z",
+  "lastRunUtc": "2026-12-14T10:31:16Z",
   "leagueName": "New League Who Dis",
   "season": "2026-2027",
   "auditIssuesUrl": "https://github.com/mcmontag/fhl-goalie-points-ui/issues",
-  "currentScoringPeriod": 76,
-  "currentWeek": 11,
+  "currentScoringPeriod": 77,
+  "currentWeek": 12,
   "totalWeeks": 25,
   "regularSeasonWeeks": 23,
   "scoringRules": {
@@ -87,6 +87,12 @@
   {
    "week": 11,
    "start": "2026-12-07",
+   "end": "2026-12-13",
+   "days": 7
+  },
+  {
+   "week": 12,
+   "start": "2026-12-14",
    "end": null,
    "days": null
   }
@@ -1361,21 +1367,21 @@
   {
    "id": 41,
    "week": 11,
-   "final": false,
+   "final": true,
    "playoff": false,
    "homeTeam": {
     "id": 6,
     "name": "Let's do that hockey",
-    "rawScore": 152.5,
-    "adjustedScore": 152.5,
+    "rawScore": 176.2,
+    "adjustedScore": 176.2,
     "adjustment": 0.0,
     "goaliePoints": 0.0
    },
    "awayTeam": {
     "id": 7,
     "name": "Justin Danforth for Hart",
-    "rawScore": 170.5,
-    "adjustedScore": 172.5,
+    "rawScore": 178.45,
+    "adjustedScore": 180.45,
     "adjustment": 2.0,
     "goaliePoints": 2.0
    },
@@ -1386,13 +1392,13 @@
   {
    "id": 42,
    "week": 11,
-   "final": false,
+   "final": true,
    "playoff": false,
    "homeTeam": {
     "id": 2,
     "name": "it me",
-    "rawScore": 143.7,
-    "adjustedScore": 143.7,
+    "rawScore": 153.6,
+    "adjustedScore": 153.6,
     "adjustment": 0.0,
     "goaliePoints": 0.0
    },
@@ -1404,28 +1410,28 @@
     "adjustment": 0.0,
     "goaliePoints": 0.0
    },
-   "rawLeader": "AWAY",
-   "adjustedLeader": "AWAY",
+   "rawLeader": "HOME",
+   "adjustedLeader": "HOME",
    "flipped": false
   },
   {
    "id": 43,
    "week": 11,
-   "final": false,
+   "final": true,
    "playoff": false,
    "homeTeam": {
     "id": 8,
     "name": "Columbus Landsharks",
-    "rawScore": 129.45,
-    "adjustedScore": 129.45,
+    "rawScore": 144.35,
+    "adjustedScore": 144.35,
     "adjustment": 0.0,
     "goaliePoints": 0.0
    },
    "awayTeam": {
     "id": 1,
     "name": "McDavid, et al. 2026",
-    "rawScore": 173.35,
-    "adjustedScore": 173.35,
+    "rawScore": 190.25,
+    "adjustedScore": 190.25,
     "adjustment": 0.0,
     "goaliePoints": 0.0
    },
@@ -1436,26 +1442,126 @@
   {
    "id": 44,
    "week": 11,
-   "final": false,
+   "final": true,
    "playoff": false,
    "homeTeam": {
     "id": 4,
     "name": "Knies Guys Finish 1st",
-    "rawScore": 100.15,
-    "adjustedScore": 100.15,
+    "rawScore": 108.15,
+    "adjustedScore": 108.15,
     "adjustment": 0.0,
     "goaliePoints": 0.0
    },
    "awayTeam": {
     "id": 5,
     "name": "Fresh Prince",
-    "rawScore": 110.05,
-    "adjustedScore": 112.05,
+    "rawScore": 130.35,
+    "adjustedScore": 132.35,
     "adjustment": 2.0,
     "goaliePoints": 2.0
    },
    "rawLeader": "AWAY",
    "adjustedLeader": "AWAY",
+   "flipped": false
+  },
+  {
+   "id": 45,
+   "week": 12,
+   "final": false,
+   "playoff": false,
+   "homeTeam": {
+    "id": 3,
+    "name": "Nicholas's Nifty Team",
+    "rawScore": 0.0,
+    "adjustedScore": 0.0,
+    "adjustment": 0.0,
+    "goaliePoints": 0.0
+   },
+   "awayTeam": {
+    "id": 6,
+    "name": "Let's do that hockey",
+    "rawScore": 0.0,
+    "adjustedScore": 0.0,
+    "adjustment": 0.0,
+    "goaliePoints": 0.0
+   },
+   "rawLeader": "TIE",
+   "adjustedLeader": "TIE",
+   "flipped": false
+  },
+  {
+   "id": 46,
+   "week": 12,
+   "final": false,
+   "playoff": false,
+   "homeTeam": {
+    "id": 1,
+    "name": "McDavid, et al. 2026",
+    "rawScore": 0.0,
+    "adjustedScore": 0.0,
+    "adjustment": 0.0,
+    "goaliePoints": 0.0
+   },
+   "awayTeam": {
+    "id": 2,
+    "name": "it me",
+    "rawScore": 0.0,
+    "adjustedScore": 0.0,
+    "adjustment": 0.0,
+    "goaliePoints": 0.0
+   },
+   "rawLeader": "TIE",
+   "adjustedLeader": "TIE",
+   "flipped": false
+  },
+  {
+   "id": 47,
+   "week": 12,
+   "final": false,
+   "playoff": false,
+   "homeTeam": {
+    "id": 5,
+    "name": "Fresh Prince",
+    "rawScore": 0.0,
+    "adjustedScore": 0.0,
+    "adjustment": 0.0,
+    "goaliePoints": 0.0
+   },
+   "awayTeam": {
+    "id": 8,
+    "name": "Columbus Landsharks",
+    "rawScore": 0.0,
+    "adjustedScore": 0.0,
+    "adjustment": 0.0,
+    "goaliePoints": 0.0
+   },
+   "rawLeader": "TIE",
+   "adjustedLeader": "TIE",
+   "flipped": false
+  },
+  {
+   "id": 48,
+   "week": 12,
+   "final": false,
+   "playoff": false,
+   "homeTeam": {
+    "id": 7,
+    "name": "Justin Danforth for Hart",
+    "rawScore": 0.0,
+    "adjustedScore": 0.0,
+    "adjustment": 0.0,
+    "goaliePoints": 0.0
+   },
+   "awayTeam": {
+    "id": 4,
+    "name": "Knies Guys Finish 1st",
+    "rawScore": 0.0,
+    "adjustedScore": 0.0,
+    "adjustment": 0.0,
+    "goaliePoints": 0.0
+   },
+   "rawLeader": "TIE",
+   "adjustedLeader": "TIE",
    "flipped": false
   }
  ]
