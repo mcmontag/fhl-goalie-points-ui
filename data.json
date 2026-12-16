@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastRunUtc": "2026-12-16T07:52:24Z",
+  "lastRunUtc": "2026-12-16T18:40:10Z",
   "leagueName": "New League Who Dis",
   "season": "2026-2027",
   "auditIssuesUrl": "https://github.com/mcmontag/fhl-goalie-points-ui/issues",
@@ -1472,16 +1472,16 @@
    "homeTeam": {
     "id": 3,
     "name": "Nicholas's Nifty Team",
-    "rawScore": 4.25,
-    "adjustedScore": 4.25,
+    "rawScore": 39.75,
+    "adjustedScore": 39.75,
     "adjustment": 0.0,
     "goaliePoints": 0.0
    },
    "awayTeam": {
     "id": 6,
     "name": "Let's do that hockey",
-    "rawScore": 3.1,
-    "adjustedScore": 3.1,
+    "rawScore": 36.65,
+    "adjustedScore": 36.65,
     "adjustment": 0.0,
     "goaliePoints": 0.0
    },
@@ -1497,16 +1497,16 @@
    "homeTeam": {
     "id": 1,
     "name": "McDavid, et al. 2026",
-    "rawScore": 8.0,
-    "adjustedScore": 8.0,
+    "rawScore": 34.25,
+    "adjustedScore": 34.25,
     "adjustment": 0.0,
     "goaliePoints": 0.0
    },
    "awayTeam": {
     "id": 2,
     "name": "it me",
-    "rawScore": 20.05,
-    "adjustedScore": 20.05,
+    "rawScore": 49.15,
+    "adjustedScore": 49.15,
     "adjustment": 0.0,
     "goaliePoints": 0.0
    },
@@ -1522,16 +1522,16 @@
    "homeTeam": {
     "id": 5,
     "name": "Fresh Prince",
-    "rawScore": 29.4,
-    "adjustedScore": 29.4,
+    "rawScore": 57.0,
+    "adjustedScore": 57.0,
     "adjustment": 0.0,
     "goaliePoints": 0.0
    },
    "awayTeam": {
     "id": 8,
     "name": "Columbus Landsharks",
-    "rawScore": 12.7,
-    "adjustedScore": 12.7,
+    "rawScore": 40.5,
+    "adjustedScore": 40.5,
     "adjustment": 0.0,
     "goaliePoints": 0.0
    },
@@ -1547,21 +1547,21 @@
    "homeTeam": {
     "id": 7,
     "name": "Justin Danforth for Hart",
-    "rawScore": 7.95,
-    "adjustedScore": 7.95,
+    "rawScore": 38.65,
+    "adjustedScore": 38.65,
     "adjustment": 0.0,
     "goaliePoints": 0.0
    },
    "awayTeam": {
     "id": 4,
     "name": "Knies Guys Finish 1st",
-    "rawScore": 21.3,
-    "adjustedScore": 21.3,
+    "rawScore": 34.25,
+    "adjustedScore": 34.25,
     "adjustment": 0.0,
     "goaliePoints": 0.0
    },
-   "rawLeader": "AWAY",
-   "adjustedLeader": "AWAY",
+   "rawLeader": "HOME",
+   "adjustedLeader": "HOME",
    "flipped": false
   }
  ]
