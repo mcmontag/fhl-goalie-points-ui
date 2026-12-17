@@ -1,10 +1,10 @@
 {
  "meta": {
-  "lastRunUtc": "2026-12-16T18:40:10Z",
+  "lastRunUtc": "2026-12-17T06:53:38Z",
   "leagueName": "New League Who Dis",
   "season": "2026-2027",
   "auditIssuesUrl": "https://github.com/mcmontag/fhl-goalie-points-ui/issues",
-  "currentScoringPeriod": 79,
+  "currentScoringPeriod": 80,
   "currentWeek": 12,
   "totalWeeks": 25,
   "regularSeasonWeeks": 23,
