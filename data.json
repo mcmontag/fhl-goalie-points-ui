@@ -1,10 +1,10 @@
 {
  "meta": {
-  "lastRunUtc": "2026-12-23T08:36:34Z",
+  "lastRunUtc": "2026-12-24T09:53:24Z",
   "leagueName": "New League Who Dis",
   "season": "2026-2027",
   "auditIssuesUrl": "https://github.com/mcmontag/fhl-goalie-points-ui/issues",
-  "currentScoringPeriod": 86,
+  "currentScoringPeriod": 87,
   "currentWeek": 13,
   "totalWeeks": 25,
   "regularSeasonWeeks": 23,
@@ -1653,8 +1653,8 @@
    "homeTeam": {
     "id": 4,
     "name": "Knies Guys Finish 1st",
-    "rawScore": 60.1,
-    "adjustedScore": 60.1,
+    "rawScore": 62.1,
+    "adjustedScore": 62.1,
     "adjustment": 0.0,
     "goaliePoints": 0.0
    },
