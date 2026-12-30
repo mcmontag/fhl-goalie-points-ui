@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastRunUtc": "2026-12-29T16:14:29Z",
+  "lastRunUtc": "2026-12-30T03:16:03Z",
   "leagueName": "New League Who Dis",
   "season": "2026-2027",
   "auditIssuesUrl": "https://github.com/mcmontag/fhl-goalie-points-ui/issues",
@@ -373,6 +373,30 @@
    "timeInPeriod": "04:34",
    "highlightUrl": "https://nhl.com/video/nyr-car-svechnikov-scores-goal-against-dylan-garand-6409451720112",
    "auditIssue": 12
+  },
+  {
+   "id": "2026020630-593-8483703-assist",
+   "timestamp": "2026-12-30T00:00:00Z",
+   "gameDate": "2026-12-29",
+   "week": 14,
+   "scoringPeriod": 92,
+   "matchupId": 54,
+   "goalieName": "Sergei Murashov",
+   "goalieId": 8483703,
+   "nhlTeam": "PIT",
+   "headshotUrl": "https://assets.nhle.com/mugs/nhl/20262027/PIT/8483703.png",
+   "fantasyTeamId": 2,
+   "fantasyTeamName": "it me",
+   "eventType": "assist",
+   "strength": "ev",
+   "pointsAdded": 0.0,
+   "benched": true,
+   "gameId": 2026020630,
+   "eventId": 593,
+   "period": 2,
+   "timeInPeriod": "10:04",
+   "highlightUrl": "https://nhl.com/video/car-pit-crosby-scores-goal-against-brandon-bussi-6410296662112",
+   "auditIssue": null
   }
  ],
  "matchups": [
