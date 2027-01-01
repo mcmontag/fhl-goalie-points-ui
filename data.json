@@ -1,10 +1,10 @@
 {
  "meta": {
-  "lastRunUtc": "2026-12-31T11:57:06Z",
+  "lastRunUtc": "2027-01-01T12:12:54Z",
   "leagueName": "New League Who Dis",
   "season": "2026-2027",
   "auditIssuesUrl": "https://github.com/mcmontag/fhl-goalie-points-ui/issues",
-  "currentScoringPeriod": 94,
+  "currentScoringPeriod": 95,
   "currentWeek": 14,
   "totalWeeks": 25,
   "regularSeasonWeeks": 23,
@@ -1708,21 +1708,21 @@
    "homeTeam": {
     "id": 5,
     "name": "Fresh Prince",
-    "rawScore": 60.1,
-    "adjustedScore": 60.1,
+    "rawScore": 105.65,
+    "adjustedScore": 105.65,
     "adjustment": 0.0,
     "goaliePoints": 0.0
    },
    "awayTeam": {
     "id": 6,
     "name": "Let's do that hockey",
-    "rawScore": 71.45,
-    "adjustedScore": 71.45,
+    "rawScore": 91.95,
+    "adjustedScore": 91.95,
     "adjustment": 0.0,
     "goaliePoints": 0.0
    },
-   "rawLeader": "AWAY",
-   "adjustedLeader": "AWAY",
+   "rawLeader": "HOME",
+   "adjustedLeader": "HOME",
    "flipped": false
   },
   {
@@ -1733,16 +1733,16 @@
    "homeTeam": {
     "id": 7,
     "name": "Justin Danforth for Hart",
-    "rawScore": 61.35,
-    "adjustedScore": 61.35,
+    "rawScore": 83.85,
+    "adjustedScore": 83.85,
     "adjustment": 0.0,
     "goaliePoints": 0.0
    },
    "awayTeam": {
     "id": 2,
     "name": "it me",
-    "rawScore": 58.45,
-    "adjustedScore": 58.45,
+    "rawScore": 69.35,
+    "adjustedScore": 69.35,
     "adjustment": 0.0,
     "goaliePoints": 0.0
    },
@@ -1758,16 +1758,16 @@
    "homeTeam": {
     "id": 3,
     "name": "Nicholas's Nifty Team",
-    "rawScore": 51.65,
-    "adjustedScore": 51.65,
+    "rawScore": 67.7,
+    "adjustedScore": 67.7,
     "adjustment": 0.0,
     "goaliePoints": 0.0
    },
    "awayTeam": {
     "id": 8,
     "name": "Columbus Landsharks",
-    "rawScore": 62.95,
-    "adjustedScore": 62.95,
+    "rawScore": 75.65,
+    "adjustedScore": 75.65,
     "adjustment": 0.0,
     "goaliePoints": 0.0
    },
@@ -1783,16 +1783,16 @@
    "homeTeam": {
     "id": 1,
     "name": "McDavid, et al. 2026",
-    "rawScore": 86.05,
-    "adjustedScore": 86.05,
+    "rawScore": 131.05,
+    "adjustedScore": 131.05,
     "adjustment": 0.0,
     "goaliePoints": 0.0
    },
    "awayTeam": {
     "id": 4,
     "name": "Knies Guys Finish 1st",
-    "rawScore": 58.7,
-    "adjustedScore": 58.7,
+    "rawScore": 105.2,
+    "adjustedScore": 105.2,
     "adjustment": 0.0,
     "goaliePoints": 0.0
    },
